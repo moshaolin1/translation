@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+SC:wght@200;400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Serif SC", serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .vertical-rl {
+    writing-mode: vertical-rl;
+  }
+}
+
+:root {
+  --ink: #2C2C2C;
+  --paper: #F5F2ED;
+  --cinnabar: #A52A2A;
+  --jade: #5A5A40;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+  font-family: var(--font-sans);
+}
+
+/* Scroll paper effect */
+.paper-texture {
+  background-image: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.4) 0%, transparent 100%);
+}
+
+.seal-bg {
+  background-color: var(--cinnabar);
+}
+
+.ink-border {
+  border-color: rgba(44, 44, 44, 0.15);
+}
